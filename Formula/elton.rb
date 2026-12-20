@@ -1,8 +1,8 @@
 class Elton < Formula
   desc "Access, Review and Index Existing Species Interaction Datasets "
   homepage "https://github.com/globalbioticinteractions/elton"
-  url "https://github.com/globalbioticinteractions/elton/releases/download/0.17.3/elton.tar.gz"
-  sha256 "62e396d456ab1d5650a6f7bce334d632265970288d685b95aebee8101d20a0b8"
+  url "https://github.com/globalbioticinteractions/elton/releases/download/0.17.4/elton.tar.gz"
+  sha256 "6369409f8d67d58d6d3734785c8115cfb40e2f292b89a39a8448b7bcb7fa67a9"
   license "GPLv3"
 
   depends_on "openjdk@21"
